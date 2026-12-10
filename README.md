@@ -113,6 +113,7 @@ Projected annual revenue = New Slot Spot Rate x 8 spots per episode x 250 episod
 
 - Synthetic data; planted belts; placeholder schedule.
 - Belt analysis covers Mon-Fri strips only. Weekend programming is shown for audience context (Pages 1 and 2) but is not scored as belts.
+- The `.pbix` remembers the folder on the author's PC where the CSVs were loaded from, so **Refresh** will fail on another machine. To refresh, point the data sources at your own copy of the `output/` folder (Home > Transform data > Data source settings). Without refreshing, the report opens and works normally.
 - Single channel; no competitor or share analysis.
 - Candidate-belt rule is editorial, and score weights are a judgement.
 - Special-period dates are approximate.
