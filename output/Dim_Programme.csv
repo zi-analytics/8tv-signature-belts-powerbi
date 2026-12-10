@@ -1,0 +1,30 @@
+Programme_ID,Day_Pattern,Title,Genre,Start_Time,End_Time,Duration_Min,Daypart,Is_Weekday_Strip
+WD-0000,Mon-Fri,Late Night Cinema,Movies,00:00,01:00,60,Late Night (22:00-01:00),True
+WD-0100,Mon-Fri,Overnight Loop,Variety/Reality,01:00,06:00,300,Graveyard (01:00-06:00),True
+WD-0600,Mon-Fri,Zao Chen Headlines,Mandarin News,06:00,07:00,60,Breakfast (06:00-09:00),True
+WD-0700,Mon-Fri,Kopitiam Morning,Lifestyle/Food,07:00,09:00,120,Breakfast (06:00-09:00),True
+WD-0900,Mon-Fri,Drama Replay Hour,Chinese Drama,09:00,10:00,60,Late Morning (09:00-12:00),True
+WD-1000,Mon-Fri,Wok Stories,Lifestyle/Food,10:00,11:30,90,Late Morning (09:00-12:00),True
+WD-1130,Mon-Fri,Midday News Brief,Mandarin News,11:30,12:00,30,Late Morning (09:00-12:00),True
+WD-1200,Mon-Fri,Asian Drama Matinee,Asian/Korean Drama (dubbed),12:00,14:00,120,Afternoon (12:00-17:00),True
+WD-1400,Mon-Fri,Afternoon Chat Table,Talk Show,14:00,15:00,60,Afternoon (12:00-17:00),True
+WD-1500,Mon-Fri,Afternoon Drama Rerun,Chinese Drama,15:00,17:00,120,Afternoon (12:00-17:00),True
+WD-1700,Mon-Fri,Fringe Funtime,Variety/Reality,17:00,18:30,90,Early Fringe (17:00-19:00),True
+WD-1830,Mon-Fri,Evening News Flash,Mandarin News,18:30,19:00,30,Early Fringe (17:00-19:00),True
+WD-1900,Mon-Fri,Prime Mandarin News,Mandarin News,19:00,20:00,60,Primetime (19:00-22:00),True
+WD-2000,Mon-Fri,Kampung Heartbeat,Local Chinese Drama,20:00,21:00,60,Primetime (19:00-22:00),True
+WD-2100,Mon-Fri,City Lights Saga,Asian/Korean Drama (dubbed),21:00,22:00,60,Primetime (19:00-22:00),True
+WD-2200,Mon-Fri,Night Wrap,Mandarin News,22:00,22:30,30,Late Night (22:00-01:00),True
+WD-2230,Mon-Fri,Midnight Kopitiam,Talk Show,22:30,23:30,60,Late Night (22:00-01:00),True
+WD-2330,Mon-Fri,Late Laughs,Variety/Reality,23:30,00:00,30,Late Night (22:00-01:00),True
+WE-0000,Sat-Sun,Weekend Late Cinema,Movies,00:00,01:00,60,Late Night (22:00-01:00),False
+WE-0100,Sat-Sun,Overnight Loop,Variety/Reality,01:00,06:00,300,Graveyard (01:00-06:00),False
+WE-0600,Sat-Sun,Weekend Wake-Up,Lifestyle/Food,06:00,09:00,180,Breakfast (06:00-09:00),False
+WE-0900,Sat-Sun,Weekend Cooking Club,Lifestyle/Food,09:00,12:00,180,Late Morning (09:00-12:00),False
+WE-1200,Sat-Sun,Weekend Movie Matinee,Movies,12:00,15:00,180,Afternoon (12:00-17:00),False
+WE-1500,Sat-Sun,Weekend Variety Show,Variety/Reality,15:00,17:00,120,Afternoon (12:00-17:00),False
+WE-1700,Sat-Sun,Fringe Weekend Fun,Variety/Reality,17:00,19:00,120,Early Fringe (17:00-19:00),False
+WE-1900,Sat-Sun,Weekend Prime News,Mandarin News,19:00,20:00,60,Primetime (19:00-22:00),False
+WE-2000,Sat-Sun,Weekend Prime Movie,Movies,20:00,22:00,120,Primetime (19:00-22:00),False
+WE-2200,Sat-Sun,Weekend Talk Night,Talk Show,22:00,23:00,60,Late Night (22:00-01:00),False
+WE-2300,Sat-Sun,Late Weekend Movie,Movies,23:00,00:00,60,Late Night (22:00-01:00),False
