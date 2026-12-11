@@ -1,4 +1,4 @@
-# 8TV Signature Belts: Power BI Case Study (Portfolio #4)
+# 8TV Signature Belts: Power BI Case Study
 
 **Question:** Which non-primetime weekday programmes work as "signature belts" (recurring weekday-strip slots) for 8TV's Chinese adult audience, and where is the white space for a new one?
 
@@ -126,3 +126,8 @@ Star-schema modelling, many-to-one relationships and filter direction, DAX (`CAL
 ## 10. Reproduce
 
 Run `generate_tv_ratings.py` (needs `pandas` and `numpy`) to write the nine CSVs to `./output`, then load them into Power BI Desktop.
+
+
+## Author
+
+Zurie Ismail | [LinkedIn](https://www.linkedin.com/in/zurie-i-8b1a36452) | [GitHub](https://github.com/zi-analytics)
